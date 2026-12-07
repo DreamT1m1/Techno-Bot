@@ -39,3 +39,11 @@ tasks.withType<JavaCompile> {
     options.encoding = "UTF-8"
     options.isIncremental = true
 }
+
+tasks.shadowJar {
+    archiveClassifier.set("")
+
+    manifest {
+        attributes["Main-Class"] = application.mainClass.get()
+    }
+}
