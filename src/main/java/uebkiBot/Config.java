@@ -21,4 +21,16 @@ public class Config {
     public static String getToken() {
         return properties.getProperty("bot.token");
     }
+
+    public static String getDatabaseUrl() {
+        return properties.getProperty("db.url");
+    }
+
+    public static String getDatabaseUser() {
+        return properties.getProperty("db.user");
+    }
+
+    public static String getDatabasePassword() {
+        return properties.getProperty("db.password");
+    }
 }

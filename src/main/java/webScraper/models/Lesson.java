@@ -49,6 +49,7 @@ public class Lesson {
     private List<String> teachers;
     private List<String> rooms;
     private String campus;
+    private String note;
 
     public String getDayName() {
         return DayOfWeek.of(day + 1).toString();

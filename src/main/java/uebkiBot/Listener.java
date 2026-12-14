@@ -26,6 +26,11 @@ public class Listener extends ListenerAdapter {
             } catch (IOException e) {
                 throw new RuntimeException(e);
             }
+        } else if (content.startsWith("!set channel")) {
+            String[] channelSetting = content.split(" ");
+            if (channelSetting.length == 3) {
+
+            }
         }
     }
 }

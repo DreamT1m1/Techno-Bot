@@ -20,6 +20,7 @@ dependencies {
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
     implementation("net.dv8tion:JDA:${jdaVersion}")
     implementation("com.fasterxml.jackson.core:jackson-databind:2.20.1")
+    implementation("com.zaxxer:HikariCP:7.1.0")
 
     compileOnly("org.projectlombok:lombok:1.18.48")
     annotationProcessor("org.projectlombok:lombok:1.18.48")
