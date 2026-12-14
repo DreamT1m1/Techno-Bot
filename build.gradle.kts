@@ -21,6 +21,7 @@ dependencies {
     implementation("net.dv8tion:JDA:${jdaVersion}")
     implementation("com.fasterxml.jackson.core:jackson-databind:2.20.1")
     implementation("com.zaxxer:HikariCP:7.1.0")
+    implementation("org.postgresql:postgresql:42.7.8")
 
     compileOnly("org.projectlombok:lombok:1.18.48")
     annotationProcessor("org.projectlombok:lombok:1.18.48")
